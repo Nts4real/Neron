@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Your Name</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-size: 16px; line-height: 1.7; color: #333; max-width: 900px; margin: 0 auto; padding: 20px;
+        }
+        nav {
+            border-bottom: 1px solid #e0e0e0; margin-bottom: 40px; padding-bottom: 15px;
+            display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+        }
+        .nav-brand { font-weight: 500; font-size: 18px; color: #333; text-decoration: none; }
+        .nav-links { display: flex; gap: 25px; list-style: none; flex-wrap: wrap; }
+        .nav-links a { color: #555; text-decoration: none; font-size: 15px; }
+        .nav-links a:hover { color: #000; text-decoration: underline; }
+        .dropdown { position: relative; }
+        .dropdown-content {
+            display: none; position: absolute; background-color: #f9f9f9; min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.1); z-index: 1; top: 25px;
+        }
+        .dropdown-content a { color: #333; padding: 12px 16px; display: block; }
+        .dropdown-content a:hover { background-color: #f1f1f1; }
+        .dropdown:hover .dropdown-content { display: block; }
+        h1 { font-size: 24px; font-weight: 500; margin-top: 10px; margin-bottom: 20px; color: #222; }
+        h2 { font-size: 20px; font-weight: 500; margin-top: 40px; margin-bottom: 15px; color: #333; }
+        p { margin-bottom: 15px; }
+        a { color: #0066cc; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .cv-item { margin-bottom: 25px; }
+        .cv-title { font-weight: 500; font-size: 17px; margin-bottom: 5px; }
+        .cv-subtitle { color: #555; margin-bottom: 5px; }
+        .cv-date { color: #666; font-style: italic; margin-bottom: 10px; }
+        ul { margin-left: 20px; margin-bottom: 15px; }
+        li { margin-bottom: 6px; }
+        hr { border: none; border-top: 1px solid #e0e0e0; margin: 35px 0; }
+        @media (max-width: 768px) {
+            nav { flex-direction: column; align-items: flex-start; }
+            .nav-links { margin-top: 15px; gap: 15px; font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="nav-brand">Your Name</a>
+        <ul class="nav-links">
+            <li><a href="index.html">home</a></li>
+            <li><a href="research.html">research</a></li>
+            <li><a href="cv.html">cv</a></li>
+            <li><a href="teaching.html">teaching</a></li>
+            <li class="dropdown">
+                <a href="#" style="cursor: pointer;">more ▾</a>
+                <div class="dropdown-content">
+                    <a href="bio.html">bio</a>
+                    <a href="contact.html">contact</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Curriculum Vitae</h1>
+
+        <p><a href="cv.pdf">Download PDF</a></p>
+
+        <hr>
+
+        <h2>Current Position</h2>
+
+        <div class="cv-item">
+            <div class="cv-title">Economist</div>
+            <div class="cv-subtitle">Ministry of Finance, Seychelles</div>
+            <div class="cv-date">2020 - Present</div>
+            <p>Focus on tourism forecasting, statistical analysis, and economic modeling. Developing econometric models for tourist arrivals prediction and managing national statistics portal development.</p>
+        </div>
+
+        <hr>
+
+        <h2>Education</h2>
+
+        <div class="cv-item">
+            <div class="cv-title">First Class Honours</div>
+            <div class="cv-subtitle">[Your University]</div>
+            <div class="cv-date">[Year]</div>
+            <p>Multiple awards for academic performance in economics and related fields.</p>
+            <p><strong>Research Focus:</strong> Education economics, tourism forecasting, statistical analysis, public policy</p>
+        </div>
+
+        <hr>
+
+        <h2>Research Interests</h2>
+
+        <ul>
+            <li>Tourism Economics and Forecasting</li>
+            <li>Education Economics</li>
+            <li>Statistical Modeling and Data Science</li>
+            <li>Public Policy Analysis</li>
+            <li>Econometric Methods</li>
+        </ul>
+
+        <hr>
+
+        <h2>Selected Projects</h2>
+
+        <div class="cv-item">
+            <div class="cv-title">Tourism Forecasting Models</div>
+            <p>Developing country-specific econometric approaches using GDP elasticities, Google Trends data, and inflation adjustments to predict tourist arrivals through 2030.</p>
+        </div>
+
+        <div class="cv-item">
+            <div class="cv-title">Seychelles Statistics Portal</div>
+            <p>Building comprehensive web-based platform with interactive charts for tourism, health, education, economy, and demographics data.</p>
+        </div>
+
+        <div class="cv-item">
+            <div class="cv-title">Education Economics Research</div>
+            <p>"The Educational and Labour Market Effects of the 1976 Universal Primary Education Programme in Nigeria"</p>
+        </div>
+
+        <hr>
+
+        <h2>Technical Skills</h2>
+
+        <p><strong>Statistical Software:</strong> R, Python, Excel</p>
+        <p><strong>Web Development:</strong> HTML, CSS, JavaScript, modern frameworks</p>
+        <p><strong>Data Analysis:</strong> Econometric modeling, panel regression, time series forecasting</p>
+        <p><strong>Tools:</strong> Git, LaTeX, data visualization libraries</p>
+
+        <hr>
+
+        <h2>Awards & Recognition</h2>
+
+        <ul>
+            <li>First Class Honours</li>
+            <li>Multiple Academic Performance Awards</li>
+            <li>[Additional awards and recognition]</li>
+        </ul>
+
+        <hr>
+
+        <h2>Professional Activities</h2>
+
+        <ul>
+            <li>Statistical analysis and forecasting</li>
+            <li>Web application development</li>
+            <li>Data visualization and reporting</li>
+            <li>Economic research and policy analysis</li>
+        </ul>
+
+        <hr>
+
+        <p><em>Last updated: December 2024</em></p>
+    </main>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Ed Rubin style replication */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Navigation */
+        nav {
+            border-bottom: 1px solid #e0e0e0;
+            margin-bottom: 40px;
+            padding-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .nav-brand {
+            font-weight: 500;
+            font-size: 18px;
+            color: #333;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #555;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .nav-links a:hover {
+            color: #000;
+            text-decoration: underline;
+        }
+
+        /* Dropdown */
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+            z-index: 1;
+            top: 25px;
+        }
+
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            display: block;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* Profile Image */
+        .profile-img {
+            max-width: 250px;
+            border-radius: 4px;
+            margin: 20px 0;
+            float: right;
+            margin-left: 30px;
+        }
+
+        /* Content */
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .arrow-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 20px;
+        }
+
+        .arrow-list li {
+            margin-bottom: 8px;
+        }
+
+        .arrow-list li:before {
+            content: "↳ ";
+            margin-right: 5px;
+            color: #666;
+        }
+
+        .intro-section {
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .profile-img {
+                float: none;
+                display: block;
+                margin: 20px auto;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-links {
+                margin-top: 15px;
+                gap: 15px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="nav-brand">Your Name</a>
+        <ul class="nav-links">
+            <li><a href="index.html">home</a></li>
+            <li><a href="research.html">research</a></li>
+            <li><a href="cv.html">cv</a></li>
+            <li><a href="teaching.html">teaching</a></li>
+            <li class="dropdown">
+                <a href="#" style="cursor: pointer;">more ▾</a>
+                <div class="dropdown-content">
+                    <a href="bio.html">bio</a>
+                    <a href="contact.html">contact</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <img src="photos/profile.jpg" alt="Profile Photo" class="profile-img" onerror="this.src='https://via.placeholder.com/250x300/e0e0e0/666666?text=Add+Your+Photo'">
+
+        <p>I'm <a href="bio.html">Your Name</a>, an economist at the <a href="https://www.finance.gov.sc">Ministry of Finance, Seychelles</a>.</p>
+
+        <div class="intro-section">
+            <h3>research</h3>
+            <p>I'm an economist specializing in tourism forecasting and statistical analysis. My work focuses on developing econometric models to predict tourist arrivals using GDP data, Google Trends, and other economic indicators.</p>
+            
+            <p>As a quantitative economist, I tackle these challenges with tools from econometrics, statistics, and data science.</p>
+            
+            <p>Examples from recent projects...</p>
+            <ul class="arrow-list">
+                <li><em>tourism forecasting models for Seychelles</em></li>
+                <li><em>comprehensive statistics website development</em></li>
+                <li><em>econometric panel regression for tourist arrivals</em></li>
+                <li><em>import documentation and data processing</em></li>
+                <li><em>GDP elasticity analysis by origin country</em></li>
+            </ul>
+        </div>
+
+        <div class="intro-section">
+            <h3>me</h3>
+            <p><em>Background:</em> First Class Honours graduate with multiple academic awards, specializing in education economics and tourism research.</p>
+            
+            <p><em>Interests:</em> Data analysis, web development, econometric modeling, public policy, and statistical visualization.</p>
+        </div>
+
+        <div class="intro-section">
+            <h3>more</h3>
+            <p>A few other professional items... I</p>
+            <ul class="arrow-list">
+                <li><em>developed the <a href="#">Seychelles Statistics Portal</a></em>,</li>
+                <li><em>work on <a href="#">tourism forecasting models</a></em>,</li>
+                <li><em>build data-driven web applications</em>,</li>
+                <li><em>conduct research in education economics</em>.</li>
+            </ul>
+            
+            <p>Please look around or <a href="contact.html">contact me</a>.</p>
+        </div>
+    </main>
+</body>
+</html>

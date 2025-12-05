@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Your Name</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-size: 16px; line-height: 1.7; color: #333; max-width: 900px; margin: 0 auto; padding: 20px;
+        }
+        nav {
+            border-bottom: 1px solid #e0e0e0; margin-bottom: 40px; padding-bottom: 15px;
+            display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+        }
+        .nav-brand { font-weight: 500; font-size: 18px; color: #333; text-decoration: none; }
+        .nav-links { display: flex; gap: 25px; list-style: none; flex-wrap: wrap; }
+        .nav-links a { color: #555; text-decoration: none; font-size: 15px; }
+        .nav-links a:hover { color: #000; text-decoration: underline; }
+        .dropdown { position: relative; }
+        .dropdown-content {
+            display: none; position: absolute; background-color: #f9f9f9; min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.1); z-index: 1; top: 25px;
+        }
+        .dropdown-content a { color: #333; padding: 12px 16px; display: block; }
+        .dropdown-content a:hover { background-color: #f1f1f1; }
+        .dropdown:hover .dropdown-content { display: block; }
+        h1 { font-size: 24px; font-weight: 500; margin-top: 10px; margin-bottom: 20px; color: #222; }
+        h2 { font-size: 20px; font-weight: 500; margin-top: 35px; margin-bottom: 15px; color: #333; }
+        p { margin-bottom: 15px; }
+        a { color: #0066cc; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        ul { margin-left: 20px; margin-bottom: 15px; }
+        li { margin-bottom: 6px; }
+        hr { border: none; border-top: 1px solid #e0e0e0; margin: 35px 0; }
+        @media (max-width: 768px) {
+            nav { flex-direction: column; align-items: flex-start; }
+            .nav-links { margin-top: 15px; gap: 15px; font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="nav-brand">Your Name</a>
+        <ul class="nav-links">
+            <li><a href="index.html">home</a></li>
+            <li><a href="research.html">research</a></li>
+            <li><a href="cv.html">cv</a></li>
+            <li><a href="teaching.html">teaching</a></li>
+            <li class="dropdown">
+                <a href="#" style="cursor: pointer;">more ▾</a>
+                <div class="dropdown-content">
+                    <a href="bio.html">bio</a>
+                    <a href="contact.html">contact</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Contact</h1>
+
+        <h2>Get in Touch</h2>
+
+        <p><strong>Email:</strong> your.email@finance.gov.sc</p>
+
+        <p><strong>Office:</strong><br>
+        Ministry of Finance<br>
+        Seychelles</p>
+
+        <p><strong>GitHub:</strong> <a href="https://github.com/yourusername">github.com/yourusername</a></p>
+
+        <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/yourprofile">linkedin.com/in/yourprofile</a></p>
+
+        <hr>
+
+        <h2>Research Inquiries</h2>
+
+        <p>I'm happy to discuss:</p>
+
+        <ul>
+            <li>Tourism forecasting methodologies</li>
+            <li>Education economics research</li>
+            <li>Statistical modeling and data visualization</li>
+            <li>Collaboration opportunities</li>
+            <li>Data science applications in economics</li>
+        </ul>
+
+        <hr>
+
+        <h2>Technical Projects</h2>
+
+        <p>For questions about my technical projects, code, or data visualizations, feel free to reach out via email or check my GitHub repositories.</p>
+
+        <hr>
+
+        <p><em>I typically respond to emails within 2-3 business days.</em></p>
+    </main>
+</body>
+</html>
